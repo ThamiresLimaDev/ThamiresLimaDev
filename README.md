@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou a Thamires Lima 👋</h1>
+<h1 align="center">Olá, eu sou a Thamires Lima </h1>
 <h3 align="center">Analista de Dados | SQL Server | Power BI </h3>
 
 <p align="center">
