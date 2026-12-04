@@ -32,6 +32,9 @@ Ao longo dessa jornada me apaixonei por dados, e é isso que me move hoje.
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ThamiresLimaDev&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas">
+</p>
 ---
 
 ##  Projetos em destaque
