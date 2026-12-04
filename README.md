@@ -32,9 +32,7 @@ Ao longo dessa jornada me apaixonei por dados, e é isso que me move hoje.
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ThamiresLimaDev&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas">
-</p>
+
 ---
 
 ##  Projetos em destaque
@@ -53,6 +51,9 @@ Ao longo dessa jornada me apaixonei por dados, e é isso que me move hoje.
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThamiresLimaDev&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens">
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ThamiresLimaDev&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas">
+</p>
 ---
 
 <p align="center">💼 Disponível para projetos e consultorias em Dados, BI e QA. Vamos conversar!</p>
