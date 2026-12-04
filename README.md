@@ -51,4 +51,8 @@ Ao longo dessa jornada me apaixonei por dados, e é isso que me move hoje.
 </p>
 ---
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ThamiresLimaDev&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas">
+</p>
+
 <p align="center">💼 Disponível para projetos e consultorias em Dados, BI e QA. Vamos conversar!</p>
