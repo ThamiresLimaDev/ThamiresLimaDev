@@ -47,12 +47,7 @@ Ao longo dessa jornada me apaixonei por dados, e é isso que me move hoje.
 ##  Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThamiresLimaDev&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThamiresLimaDev&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ThamiresLimaDev&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas">
+  <img src="https://streak-stats.demolab.com?user=ThamiresLimaDev&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
 </p>
 ---
 
